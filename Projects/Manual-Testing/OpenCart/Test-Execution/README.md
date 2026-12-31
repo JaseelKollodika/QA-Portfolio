@@ -32,4 +32,4 @@ Test Execution Report :
 
 The execution results are documented in the Excel file:
 
-Test-Execution.xlsx
+OpenCart-TestExecution Results.xlsx
